@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Dashboard | DrukFix</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+    <header class="topbar"><a class="brand" href="../index.html"><span
+                class="mark">✥</span><span><b>DrukFix</b><small>Hostel Maintenance Reporting System</small></span></a>
+        <nav class="toplinks"><a href="../dashboard/index.html">Dashboard</a><a
+                href="../report-issue/location.html">Report</a><a href="../notifications/index.html">Notifications</a><a
+                href="../profile/profile.html">Tandin</a></nav>
+    </header>
+    <div class="wrap">
+        <div class="layout">
+            <aside class="side">
+                <div class="brand"><span class="mark">✥</span><span><b>DrukFix</b><small>Hostel Maintenance Reporting
+                            System</small></span></div>
+                <nav><a class="active" href="../dashboard/index.html">Dashboard</a><a class=""
+                        href="../requests/my-requests.html">My Requests</a><a class=""
+                        href="../report-issue/location.html">Report Issue</a><a class=""
+                        href="../notifications/index.html">Notifications</a><a class=""
+                        href="../profile/profile.html">Profile</a><a class=""
+                        href="../settings/account.html">Settings</a><a class="" href="../help-support/index.html">Help &
+                        Support</a><a class="" href="../logout/index.html">Logout</a></nav>
+                <p class="center" style="color:#D4A017">Bhutan · འབྲུག</p>
+            </aside>
+            <main class="main">
+                <section class="panel">
+                    <h1>Welcome back, Tandin 👋</h1>
+                    <p class="muted">Hostel A · Block 2 · Room 205</p>
+                    <div class="stats">
+                        <div class="stat"><b>12</b>Pending</div>
+                        <div class="stat"><b>8</b>Assigned</div>
+                        <div class="stat"><b>5</b>In Progress</div>
+                        <div class="stat"><b>36</b>Completed</div>
+                    </div>
+                    <h2>Recent Requests</h2><input id="ds" placeholder="Search requests">
+                    <table id="dt">
+                        <tr>
+                            <th>ID</th>
+                            <th>Issue</th>
+                            <th>Status</th>
+                            <th>Priority</th>
+                        </tr>
+                        <tr>
+                            <td>HM-2035</td>
+                            <td>Broken bathroom tap</td>
+                            <td>In Progress</td>
+                            <td>Emergency</td>
+                        </tr>
+                        <tr>
+                            <td>HM-2034</td>
+                            <td>Tube light not working</td>
+                            <td>Assigned</td>
+                            <td>Important</td>
+                        </tr>
+                        <tr>
+                            <td>HM-2033</td>
+                            <td>Window glass broken</td>
+                            <td>Completed</td>
+                            <td>Routine</td>
+                        </tr>
+                    </table>
+                    <div class="actions"><a class="btn" href="../report-issue/location.html">+ Report New Issue</a><a
+                            class="btn outline" href="../requests/my-requests.html">View Requests</a></div>
+                </section>
+                <script>searchRows("ds", "dt")</script>
+            </main>
+        </div>
+    </div>
+    <footer class="footer">© 2026 DrukFix · Built for Bhutanese colleges</footer>
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

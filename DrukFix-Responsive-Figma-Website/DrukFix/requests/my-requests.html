@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>My Requests | DrukFix</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+    <header class="topbar"><a class="brand" href="../index.html"><span
+                class="mark">✥</span><span><b>DrukFix</b><small>Hostel Maintenance Reporting System</small></span></a>
+        <nav class="toplinks"><a href="../dashboard/index.html">Dashboard</a><a
+                href="../report-issue/location.html">Report</a><a href="../notifications/index.html">Notifications</a><a
+                href="../profile/profile.html">Tandin</a></nav>
+    </header>
+    <div class="wrap">
+        <div class="layout">
+            <aside class="side">
+                <div class="brand"><span class="mark">✥</span><span><b>DrukFix</b><small>Hostel Maintenance Reporting
+                            System</small></span></div>
+                <nav><a class="" href="../dashboard/index.html">Dashboard</a><a class="active"
+                        href="../requests/my-requests.html">My Requests</a><a class=""
+                        href="../report-issue/location.html">Report Issue</a><a class=""
+                        href="../notifications/index.html">Notifications</a><a class=""
+                        href="../profile/profile.html">Profile</a><a class=""
+                        href="../settings/account.html">Settings</a><a class="" href="../help-support/index.html">Help &
+                        Support</a><a class="" href="../logout/index.html">Logout</a></nav>
+                <p class="center" style="color:#D4A017">Bhutan · འབྲུག</p>
+            </aside>
+            <main class="main">
+                <section class="panel">
+                    <h1>My Requests</h1>
+                    <p class="muted">Track the status of your reported issues.</p><input id="rs"
+                        placeholder="Search requests">
+                    <table id="rt">
+                        <tr>
+                            <th>Issue</th>
+                            <th>Location</th>
+                            <th>Request ID</th>
+                            <th>Status</th>
+                            <th>Updated</th>
+                        </tr>
+                        <tr>
+                            <td><a href="request-details.html">Bathroom tap is leaking</a></td>
+                            <td>Hostel A · Block 2 · Room 205</td>
+                            <td>REQ-2024-00018</td>
+                            <td><span class="badge">In Progress</span></td>
+                            <td>May 14, 2024</td>
+                        </tr>
+                        <tr>
+                            <td>Corridor light not working</td>
+                            <td>Hostel A · Block 1 · Room 102</td>
+                            <td>REQ-2024-00014</td>
+                            <td><span class="badge warn">Open</span></td>
+                            <td>May 10, 2024</td>
+                        </tr>
+                        <tr>
+                            <td>Door lock is broken</td>
+                            <td>Hostel B · Block 3 · Room 305</td>
+                            <td>REQ-2024-00010</td>
+                            <td><span class="badge ok">Resolved</span></td>
+                            <td>May 11, 2024</td>
+                        </tr>
+                        <tr>
+                            <td>Fan is making noise</td>
+                            <td>Hostel C · Block 1 · Room 12</td>
+                            <td>REQ-2024-00006</td>
+                            <td>Closed</td>
+                            <td>May 7, 2024</td>
+                        </tr>
+                    </table>
+                </section>
+                <script>searchRows("rs", "rt")</script>
+            </main>
+        </div>
+    </div>
+    <footer class="footer">© 2026 DrukFix · Built for Bhutanese colleges</footer>
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

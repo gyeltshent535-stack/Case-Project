@@ -1,0 +1,267 @@
+
+:root{
+ --navy:#061f49;--navy2:#082b60;--blue:#1557c0;--blue2:#0d49ad;
+ --green:#087747;--gold:#f5a900;--red:#d92d20;
+ --paper:#ffffff;--bg:#f5f7fb;--text:#0b1d42;--muted:#52627f;--line:#e1e7f0;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px Arial,Helvetica,sans-serif;line-height:1.5}
+a{color:var(--blue);text-decoration:none}
+.topbar{background:var(--navy);color:white;padding:14px 4%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:white}
+.mark{border:2px solid var(--gold);color:var(--gold);border-radius:50%;width:48px;height:48px;display:grid;place-items:center;font-size:27px;font-weight:bold}
+.brand b{font-size:22px;display:block;line-height:1.2}.brand small{display:block;font-size:11px}
+.toplinks{display:flex;gap:18px;flex-wrap:wrap}.toplinks a{color:white;font-weight:600}
+.wrap{max-width:1400px;margin:28px auto;padding:0 18px}
+.layout{display:grid;grid-template-columns:330px minmax(0,1fr);gap:0;max-width:1600px;margin:0 auto;min-height:100vh}
+.side{background:linear-gradient(180deg,#061b43 0%,#06265a 65%,#031a3d 100%);color:white;padding:24px 18px;min-height:100vh;position:relative;overflow:hidden;border-radius:0}
+.side:after{content:"";position:absolute;left:0;right:0;bottom:0;height:310px;pointer-events:none;background:url("../images/bhutan-sidebar.svg") bottom center/100% 100% no-repeat;opacity:.98}
+.side .brand{position:relative;z-index:2;margin:0 6px 42px;align-items:center}
+.side .brand b{font-size:25px}.side .brand small{font-size:10px}
+.side nav{position:relative;z-index:2}
+.side nav a{display:flex;align-items:center;gap:13px;color:#f7f9ff;padding:14px 15px;border-radius:11px;margin:7px 0;font-size:17px;font-weight:600;transition:.15s}
+.side nav a:before{content:"";width:20px;height:20px;border:2px solid #dce8ff;border-radius:5px;display:inline-block;flex:none;opacity:.95}
+.side nav a:hover,.side nav a.active{background:linear-gradient(90deg,#174fae,#123e88);color:white}
+.side nav a.active:before{background:var(--gold);border-color:var(--gold)}
+.side .center{position:relative;z-index:2;margin-top:24px;color:var(--gold)!important}
+.main{min-width:0;padding:112px 34px 35px;background:#fff;position:relative}
+.panel,.card,.stat{background:white;border:1px solid var(--line);border-radius:13px;padding:22px;margin-bottom:17px;box-shadow:0 3px 12px rgba(10,35,75,.06)}
+h1{font-size:30px;color:#071d4b;margin:0 0 8px;line-height:1.2}h2{font-size:21px;color:#0a214d;margin:0 0 13px}h3{margin:0 0 8px}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:20px 0}
+.stat{padding:17px;margin:0;color:#52627f;font-size:14px}.stat b{font-size:29px;color:var(--blue);display:block;line-height:1.3}
+label{display:block;font-weight:700;margin:13px 0 6px;font-size:14px}
+input,select,textarea{width:100%;padding:12px 13px;border:1px solid #cbd5e3;border-radius:8px;font:inherit;background:white;color:var(--text)}
+textarea{min-height:115px}
+button,.btn{display:inline-block;border:0;border-radius:8px;background:var(--navy);color:white;padding:11px 18px;font:inherit;font-weight:600;cursor:pointer}
+button:hover,.btn:hover{filter:brightness(1.12)}
+.green{background:var(--green)!important}.gold{background:var(--gold)!important;color:#102040!important}.danger{background:var(--red)!important}
+.outline{background:white!important;color:var(--navy)!important;border:1px solid #b8c6dc!important}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.badge{display:inline-block;padding:4px 11px;border-radius:20px;background:#e8f1ff;color:#1456bb;font-size:12px;font-weight:700}
+.ok{background:#e5f5eb;color:#087747}.warn{background:#fff4dc;color:#986000}
+table{width:100%;border-collapse:collapse;background:white;border-radius:10px;overflow:hidden}
+td,th{text-align:left;padding:13px;border-bottom:1px solid #e8edf4;font-size:14px}th{background:#f7f9fc;color:#20365d}
+.hero{padding:48px;border-radius:15px;background:linear-gradient(90deg,rgba(5,26,63,.98) 0%,rgba(8,43,96,.92) 48%,rgba(8,43,96,.08) 100%),url("../images/bhutan-hero.svg") right center/cover no-repeat;color:white;position:relative;overflow:hidden;min-height:330px}
+.hero h1{color:white;font-size:40px;max-width:620px}.hero p{max-width:590px}
+.notice{background:#eef4fb;padding:14px;border-left:4px solid var(--blue);border-radius:7px}
+.settings a{display:block;padding:13px 14px;border-bottom:1px solid #edf0f5;color:#20365d}
+.settings a.active{background:#edf4ff;font-weight:bold;color:#0755c5;border-radius:8px}
+.row{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #edf0f5;gap:12px}
+.stepper{display:flex;justify-content:space-between;margin:24px 0}
+.step{text-align:center;flex:1;font-size:13px;color:var(--muted)}
+.step b{display:inline-grid;place-items:center;background:#edf1f7;color:#1b3158;border-radius:50%;width:32px;height:32px}
+.step.current b{background:#075bce;color:white}.step.current{color:#075bce;font-weight:bold}
+.footer{text-align:center;color:var(--muted);padding:24px;font-size:13px}
+.auth{max-width:550px;margin:35px auto}.center{text-align:center}
+body:has(.layout)>.topbar{position:absolute;z-index:5;top:0;right:0;width:calc(100% - 330px);height:78px;padding:10px 35px;background:#fff;color:var(--navy);border-bottom:1px solid #e7ebf2;justify-content:flex-end}
+body:has(.layout)>.topbar .brand{display:none}
+body:has(.layout)>.topbar .toplinks a{color:#132b54;font-size:14px}
+body:has(.layout)>.footer{display:none}
+body:has(.layout)>.wrap{max-width:none;margin:0;padding:0}
+body:has(.layout) .panel{border:0;box-shadow:none;padding:0;margin:0}
+body:has(.layout) .main>section.panel{min-height:calc(100vh - 145px)}
+body:has(.layout) .main h1{margin-bottom:8px}
+@media(max-width:950px){
+ .layout{grid-template-columns:230px minmax(0,1fr)}
+ .side{padding:20px 12px}.side .brand{margin-bottom:25px}
+ .side nav a{font-size:14px;padding:12px 10px}
+ .main{padding:100px 20px 25px}
+ body:has(.layout)>.topbar{width:calc(100% - 230px)}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+ .layout{display:block}.side{min-height:auto;padding:14px}
+ .side .brand{margin:0 5px 10px}.side:after{display:none}
+ .side nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+ .side nav a{margin:0;font-size:13px;padding:10px}
+ .main{padding:22px 14px}
+ body:has(.layout)>.topbar{position:static;width:100%;height:auto;padding:10px 14px}
+ body:has(.layout)>.topbar .toplinks{gap:10px}
+ .grid,.grid3{grid-template-columns:1fr}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero{padding:25px}.hero h1{font-size:30px}
+ .wrap{padding:0 10px}
+}
+
+
+/* ---------------------------------------------------------
+   FIGMA-ALIGNED DESIGN + RESPONSIVE LAYOUT
+   This section adjusts the shared design for all pages.
+   --------------------------------------------------------- */
+:root{
+ --navy:#031b45;
+ --navy2:#08295c;
+ --blue:#0757d5;
+ --blue2:#164fb3;
+ --gold:#f5a900;
+ --green:#087747;
+ --paper:#ffffff;
+ --bg:#f7f9fc;
+ --text:#071b43;
+ --muted:#526487;
+ --line:#e2e8f2;
+}
+html{scroll-behavior:smooth}
+body{background:#f7f9fc;color:#071b43}
+.topbar{
+ position:absolute;z-index:5;top:0;right:0;width:calc(100% - 330px);
+ min-height:78px;padding:12px 34px;background:#fff;color:#071b43;
+ border-bottom:1px solid #e6ebf3;display:flex;justify-content:flex-end;
+ align-items:center;gap:22px
+}
+.topbar .brand{display:none}
+.toplinks{align-items:center;gap:18px}
+.toplinks a{color:#132b54!important;font-size:14px;font-weight:600}
+.toplinks a:last-child{border-left:1px solid #e6ebf3;padding-left:18px}
+.layout{grid-template-columns:330px minmax(0,1fr);max-width:none;min-height:100vh}
+.side{
+ background:linear-gradient(180deg,#031638 0%,#06265a 65%,#031638 100%);
+ padding:24px 18px;min-height:100vh;position:relative;overflow:hidden
+}
+.side:after{
+ height:360px;background:url("../images/bhutan-sidebar.svg") bottom center/100% 100% no-repeat;
+ opacity:1
+}
+.side .brand{margin:0 6px 42px;gap:12px}
+.side .brand .mark{
+ width:54px;height:54px;border:2px solid #f5a900;color:#f5a900;
+ font-size:30px;background:rgba(245,169,0,.08)
+}
+.side .brand b{font-size:25px;letter-spacing:-.5px}
+.side .brand small{font-size:10px;line-height:1.3}
+.side nav{position:relative;z-index:2}
+.side nav a{
+ display:flex;align-items:center;gap:14px;color:#f7f9ff;
+ padding:14px 15px;border-radius:11px;margin:7px 0;
+ font-size:17px;font-weight:600;min-height:52px
+}
+.side nav a:before{
+ width:22px;height:22px;border:0;border-radius:0;
+ display:inline-grid;place-items:center;background:none;
+ font-size:20px;opacity:1
+}
+.side nav a:nth-child(1):before{content:"⌂"}
+.side nav a:nth-child(2):before{content:"▤"}
+.side nav a:nth-child(3):before{content:"✎"}
+.side nav a:nth-child(4):before{content:"♧"}
+.side nav a:nth-child(5):before{content:"♙"}
+.side nav a:nth-child(6):before{content:"⚙"}
+.side nav a:nth-child(7):before{content:"ⓘ"}
+.side nav a:nth-child(8):before{content:"⇥"}
+.side nav a:hover,.side nav a.active{
+ background:linear-gradient(90deg,#174fae,#123e88);color:#fff
+}
+.side nav a.active:before{background:none;color:#f5a900}
+.side .center{margin-top:22px;color:#f5a900!important}
+.main{
+ min-width:0;padding:108px 38px 36px;background:#fff;position:relative;
+ border-top-left-radius:18px
+}
+h1{font-size:30px;color:#071b43;letter-spacing:-.5px}
+h2{font-size:21px;color:#0a214d}
+.panel,.card,.stat{
+ border:1px solid #e3e9f2;border-radius:13px;
+ box-shadow:0 2px 8px rgba(10,35,75,.055)
+}
+.main .panel{background:transparent}
+.card{padding:22px}
+.stats{gap:13px}
+.stat{background:#fff}
+input,select,textarea{
+ border:1px solid #d7dfeb;border-radius:8px;
+ min-height:44px;outline:none
+}
+input:focus,select:focus,textarea:focus{
+ border-color:#1760d5;box-shadow:0 0 0 3px rgba(23,96,213,.10)
+}
+button,.btn{border-radius:8px;background:#061f49}
+button.gold,.btn.gold{background:#f5a900;color:#071b43}
+button.green,.btn.green{background:#087747;color:#fff}
+.outline{border-color:#cbd7e8!important}
+table{border:1px solid #e4eaf2}
+td,th{padding:14px}
+th{background:#f5f8fc}
+.hero{
+ min-height:340px;padding:46px 38px;border-radius:0;
+ background:
+ linear-gradient(90deg,rgba(255,255,255,.98) 0%,rgba(255,255,255,.88) 42%,rgba(255,255,255,.02) 100%),
+ url("../images/bhutan-hero.svg") right center/cover no-repeat;
+ color:#071b43
+}
+.hero h1{color:#071b43;font-size:42px}
+.hero p{color:#263c61}
+.notice{background:#f1f6ff;border-left-color:#0757d5}
+.step b{border:1px solid #dbe3ef}
+.step.current b{background:#0757d5}
+.settings a{padding:15px 14px}
+.footer{background:#fff}
+
+/* Wide screens */
+@media(min-width:1500px){
+ .layout{grid-template-columns:347px minmax(0,1fr)}
+ .main{padding-left:42px;padding-right:42px}
+ .topbar{width:calc(100% - 347px)}
+}
+
+/* Tablet */
+@media(max-width:1050px){
+ .layout{grid-template-columns:245px minmax(0,1fr)}
+ .side{padding:20px 12px}
+ .side .brand{margin-bottom:26px}
+ .side .brand b{font-size:22px}
+ .side nav a{font-size:14px;padding:12px 10px;gap:10px}
+ .main{padding:100px 22px 28px}
+ .topbar{width:calc(100% - 245px);padding:10px 20px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero h1{font-size:36px}
+}
+
+/* Mobile: sidebar becomes a scrollable menu above the page content */
+@media(max-width:700px){
+ .layout{display:block;min-height:100vh}
+ .side{min-height:auto;padding:14px 14px 12px;border-radius:0}
+ .side:after{display:none}
+ .side .brand{margin:0 4px 12px;gap:10px}
+ .side .brand .mark{width:42px;height:42px;font-size:24px}
+ .side .brand b{font-size:21px}
+ .side nav{
+  display:flex;overflow-x:auto;gap:6px;padding:2px 0 7px;
+  scrollbar-width:thin
+ }
+ .side nav a{
+  flex:0 0 auto;white-space:nowrap;margin:0;padding:9px 11px;
+  min-height:40px;font-size:13px
+ }
+ .side nav a:before{width:17px;height:17px;font-size:16px}
+ .main{padding:20px 14px 28px;border-radius:0}
+ .topbar{
+  position:static;width:100%;min-height:54px;padding:8px 14px;
+  justify-content:flex-end;gap:10px
+ }
+ .topbar .toplinks{gap:10px}
+ .topbar .toplinks a{font-size:12px}
+ .toplinks a:last-child{padding-left:10px}
+ .grid,.grid3{grid-template-columns:1fr}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .stat{padding:13px;font-size:12px}
+ .stat b{font-size:24px}
+ h1{font-size:25px}
+ h2{font-size:19px}
+ .hero{padding:26px 20px;min-height:290px;background-position:center}
+ .hero h1{font-size:30px}
+ .panel,.card{padding:16px}
+ table{display:block;overflow-x:auto;white-space:nowrap}
+ .stepper{gap:4px}
+ .step{font-size:11px}
+ .step b{width:27px;height:27px}
+ .auth{margin:18px auto}
+ .wrap{padding:0 8px}
+}
+@media(max-width:390px){
+ .stats{grid-template-columns:1fr 1fr}
+ .side nav a{font-size:12px;padding:8px}
+ .hero h1{font-size:27px}
+}

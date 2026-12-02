@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Settings | DrukFix</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+    <header class="topbar"><a class="brand" href="../index.html"><span
+                class="mark">✥</span><span><b>DrukFix</b><small>Hostel Maintenance Reporting System</small></span></a>
+        <nav class="toplinks"><a href="../dashboard/index.html">Dashboard</a><a
+                href="../report-issue/location.html">Report</a><a href="../notifications/index.html">Notifications</a><a
+                href="../profile/profile.html">Tandin</a></nav>
+    </header>
+    <div class="wrap">
+        <div class="layout">
+            <aside class="side">
+                <div class="brand"><span class="mark">✥</span><span><b>DrukFix</b><small>Hostel Maintenance Reporting
+                            System</small></span></div>
+                <nav><a class="" href="../dashboard/index.html">Dashboard</a><a class=""
+                        href="../requests/my-requests.html">My Requests</a><a class=""
+                        href="../report-issue/location.html">Report Issue</a><a class=""
+                        href="../notifications/index.html">Notifications</a><a class=""
+                        href="../profile/profile.html">Profile</a><a class="active"
+                        href="../settings/account.html">Settings</a><a class="" href="../help-support/index.html">Help &
+                        Support</a><a class="" href="../logout/index.html">Logout</a></nav>
+                <p class="center" style="color:#D4A017">Bhutan · འབྲུག</p>
+            </aside>
+            <main class="main">
+                <section class="panel">
+                    <h1>Settings</h1>
+                    <p class="muted">Manage your account and application preferences.</p>
+                    <div class="grid">
+                        <div class="card settings"><a class="" href="account.html">Account</a><a class=""
+                                href="security.html">Security</a><a class="" href="notifications.html">Notification
+                                Preferences</a><a class="active" href="language.html">Language</a><a class=""
+                                href="privacy.html">Privacy</a><a class="" href="about.html">About DrukFix</a></div>
+                        <div class="card">
+                            <h2>Language Settings</h2>
+                            <p class="muted">Choose the language used in DrukFix.</p>
+                            <form onsubmit="demoSave(event)"><label>Choose Language</label><select>
+                                    <option>English</option>
+                                    <option>Dzongkha</option>
+                                    <option>Hindi</option>
+                                    <option>Nepali</option>
+                                </select><label>Date Format</label><select>
+                                    <option>DD/MM/YYYY</option>
+                                    <option>MM/DD/YYYY</option>
+                                    <option>YYYY-MM-DD</option>
+                                </select><label>Time Zone</label><select>
+                                    <option>Bhutan Standard Time (GMT +6)</option>
+                                </select><button>Save Changes</button></form>
+                            <div class="notice">Full translation requires translated text for every page.</div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <footer class="footer">© 2026 DrukFix · Built for Bhutanese colleges</footer>
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>
